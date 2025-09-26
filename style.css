@@ -442,3 +442,155 @@ p {
 html {
   scroll-behavior: smooth;
 }
+/* ============================= */
+/* Tablet (≤1023px) */
+/* ============================= */
+@media (max-width: 1023px) {
+  header {
+    padding: 12px 20px;
+  }
+
+  .logo {
+    margin-left: 0;
+  }
+
+  nav ul li a {
+    padding: 12px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .hero-content {
+    padding-left: 0;
+    max-width: 100%;
+    align-items: center;
+  }
+
+  .about {
+    padding: 60px 40px;
+  }
+
+  .about-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .skills {
+    padding: 60px 40px;
+  }
+
+  .skills-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .projects {
+    padding: 60px 20px;
+  }
+
+  .project-card img {
+    height: 220px;
+  }
+
+  .contact {
+    padding: 40px 20px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer-right {
+    text-align: center;
+  }
+}
+
+/* ============================= */
+/* Mobile (≤767px) */
+/* ============================= */
+@media (max-width: 767px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .soft-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    position: absolute;
+    top: 64px;
+    right: 0;
+    width: 200px;
+    background: #fff;
+    display: none; /* Ẩn mặc định */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  nav ul.active {
+    display: flex; /* Hiện khi click */
+  }
+
+  nav ul li a {
+    padding: 12px 20px;
+    border-bottom: 1px solid #eee;
+  }
+
+  /* Hamburger menu */
+  .menu-toggle {
+    display: block;
+    cursor: pointer;
+    font-size: 24px;
+  }
+}
+
+/* ============================= */
+/* Mobile nhỏ (≤480px) */
+/* ============================= */
+@media (max-width: 480px) {
+  .about,
+  .skills,
+  .projects {
+    padding: 40px 16px;
+  }
+
+  .project-card img {
+    height: 160px;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
